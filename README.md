@@ -1,2 +1,2 @@
-# hello-world-trial
+# Hello world!
 this is my trial
